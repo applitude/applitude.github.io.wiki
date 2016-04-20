@@ -1,5 +1,6 @@
 
 ####Regler for appene utover Google sine
-- Null reklame
-- Gratis
-- Om appen bryter med google sine retningslinjer og Applitude får kontoen sin inndratt står du som utvikler til ansvar for å erstatte den for oss(25$).
+- Appen skal ikke inneholde reklame(admob og liknende).
+   - Derimot selvpromotering, som for eksempel: "Denne appen er laget av X" er greit.
+- Appen skal være gratis.
+- Om appen gjør så Applitude får kostnader, så står du som utvikler økonomisk ansvarlig.
