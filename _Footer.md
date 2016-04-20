@@ -1,0 +1,1 @@
+<p align="center">© Applitude Studentforening 2016 ©</P>
