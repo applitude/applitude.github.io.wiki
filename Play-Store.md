@@ -1,7 +1,4 @@
 
-####Hvordan legge ut apper til play store
-- får vinner til å generere an APK-fil, som blir sendt til Stein Petter eller Roy Olay
-
 ####Regler for appene utover Google sine
 - Null reklame
 - Gratis
