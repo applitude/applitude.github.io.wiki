@@ -1,1 +1,1 @@
-Welcome to the applitude.github.io wiki!
+Velkommen til Applitude Studentforening sin wiki.
