@@ -1,1 +1,0 @@
-Velkommen til Applitude Studentforening sin wiki.
